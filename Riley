@@ -1,3 +1,4 @@
 git branch -M main
 git remote add origin https://github.com/YOURNAME/mod-garage-pro.git
 git push -u origin main
+cat package.json
